@@ -14,5 +14,6 @@
     "--background-index",
     "--query-driver=C:\\Users\\HP840\\.espressif\\tools\\xtensa-esp-elf\\esp-15.2.0_20251204\\xtensa-esp-elf\\bin\\xtensa-esp32-elf-gcc.exe",
     "--compile-commands-dir=${workspaceFolder}\\build"
-  ]
+  ],
+  "idf.flashType": "JTAG"
 }
